@@ -1,11 +1,19 @@
 # Cyphra ERP
 
-Cyphra is an open-source ERP project for small and medium-sized businesses. The goal is to let teams manage orders, inventory and finances in a system they can run on their own infrastructure.
+Cyphra to otwarty system ERP projektowany dla małych i średnich firm działających w Polsce. Ma łączyć sprzedaż, magazyn i finanse, tak aby dane z zamówienia można było wykorzystać przy wydaniu towaru i wystawieniu faktury.
 
-## Project status
+## Polski rynek
 
-Cyphra is in the planning stage. There is no installable release yet.
+Projekt zakłada polskojęzyczny interfejs i obsługę dokumentów używanych w polskich firmach. Przykładowy proces sprzedaży obejmuje przyjęcie zamówienia, wystawienie dokumentu wydania zewnętrznego (WZ) i wystawienie faktury w złotych. Jednym z rozważanych kierunków rozwoju jest integracja z Krajowym Systemem e-Faktur (KSeF).
 
-## License
+## Bezpieczeństwo i kontrola nad danymi
 
-Cyphra is licensed under the [GNU Affero General Public License, version 3 only](LICENSE) (`AGPL-3.0-only`).
+Firma ma mieć możliwość uruchomienia systemu na własnym serwerze i przydzielania pracownikom dostępu zgodnie z ich obowiązkami.
+
+## Stan projektu
+
+Cyphra jest na etapie planowania. Powyższy opis przedstawia założenia projektu. Nie ma jeszcze wersji do zainstalowania.
+
+## Licencja
+
+Projekt jest udostępniany na warunkach [GNU Affero General Public License, wyłącznie w wersji 3](LICENSE) (`AGPL-3.0-only`).
