@@ -14,7 +14,7 @@ Firma ma mieć możliwość uruchomienia systemu na własnym serwerze i przydzie
 
 ## Stan projektu
 
-Cyphra jest na etapie planowania. Gotowa jest klikalna makieta ze zmyślonymi danymi: pobierz [index.html](index.html) i otwórz w przeglądarce. Powyższy opis przedstawia założenia projektu. Nie ma jeszcze wersji do zainstalowania.
+Cyphra jest na etapie planowania. Gotowa jest klikalna makieta ze zmyślonymi danymi: [otwórz ją w przeglądarce](https://reiczel01.github.io/cyphra/). Możesz też wypełnić [krótką ankietę o tym, czego brakuje w programach ERP](https://docs.google.com/forms/d/e/1FAIpQLSdbTpcRPWLlxGgbjUS0zBVpedGscyDRJRm16NVeB4J9fQJzXg/viewform). Powyższy opis przedstawia założenia projektu. Nie ma jeszcze wersji do zainstalowania.
 
 ## Licencja
 
