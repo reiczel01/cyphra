@@ -14,7 +14,7 @@ Firma ma mieć możliwość uruchomienia systemu na własnym serwerze i przydzie
 
 ## Stan projektu
 
-Cyphra jest na etapie planowania. Powyższy opis przedstawia założenia projektu. Nie ma jeszcze wersji do zainstalowania.
+Cyphra jest na etapie planowania. Gotowa jest klikalna makieta ze zmyślonymi danymi: pobierz [index.html](index.html) i otwórz w przeglądarce. Powyższy opis przedstawia założenia projektu. Nie ma jeszcze wersji do zainstalowania.
 
 ## Licencja
 
