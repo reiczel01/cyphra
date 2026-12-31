@@ -1,3 +1,5 @@
+<img src="assets/brand/cyphra.png" alt="Logo Cyphra ERP" width="160">
+
 # Cyphra ERP
 
 Cyphra to otwarty system ERP projektowany dla małych i średnich firm działających w Polsce. Ma łączyć sprzedaż, magazyn i finanse, tak aby dane z zamówienia można było wykorzystać przy wydaniu towaru i wystawieniu faktury.
